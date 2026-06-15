@@ -1,0 +1,105 @@
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: #efd9a7;;
+}
+
+.petals{
+  position:fixed;
+  inset:0;
+  overflow:hidden;
+  pointer-events:none;
+  z-index:0;
+}
+
+.petals span{
+  position:absolute;
+  top:-50px;
+  font-size:32px;
+
+  animation:fall linear infinite;
+}
+
+.petals span:nth-child(1){
+  left:10%;
+  animation-duration:12s;
+}
+
+.petals span:nth-child(2){
+  left:25%;
+  animation-duration:15s;
+}
+
+.petals span:nth-child(3){
+  left:40%;
+  animation-duration:11s;
+}
+
+.petals span:nth-child(4){
+  left:60%;
+  animation-duration:14s;
+}
+
+.petals span:nth-child(5){
+  left:75%;
+  animation-duration:13s;
+}
+
+.petals span:nth-child(6){
+  left:90%;
+  animation-duration:16s;
+}
+
+
+.slide{
+  height:100vh;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+  padding:40px;
+
+  position:relative;
+  z-index:1;
+}
+
+h1{
+  font-size:70px;
+  margin-bottom:10px;
+}
+
+h2{
+  font-size:50px;
+  margin-bottom:10px;
+}
+
+p{
+  font-size:28px;
+  max-width:700px;
+  line-height:1.6;
+}
+
+@keyframes fall{
+  from{
+    transform:
+      translateY(-100px)
+      rotate(0deg);
+  }
+
+  to{
+    transform:
+      translateY(110vh)
+      rotate(360deg);
+  }
+}
+
+.petals span:nth-child(odd){
+  animation-duration:10s;
+}
+
+.petals span:nth-child(even){
+  animation-duration:14s;
+}
